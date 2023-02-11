@@ -1,0 +1,1 @@
+Jogo 'Bingo!' desenvolvido utilizando: _html_, _css _e _javascript_. Apresentado como pré-requisito para obtenção de nota na disciplina Laboratório de de Programação _WEB _I, do curso de ADS no IF BAIANO - _Campus _Catu.
